@@ -20,7 +20,7 @@ Scholar, a Genius clone, is a website for users to share knowledge and gain insi
 ### Tracks
 
 * Logged in users can submit and edit song lyrics.
-* All users can view lyrics regardless of login status.
+* All users can view lyrics, track description, views, and producers regardless of login status.
 
 ### Annotations
 
