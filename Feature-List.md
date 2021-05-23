@@ -39,6 +39,6 @@ MelodyNimbus, a SoundCloud clone, is an audio distribution platform where users 
 * Logged in users can edit the information displayed on their user page.
 * All users can view pages of other users regardless of login status.
 
-### Upvotes/Downvotes
+### Likes
 
 * Logged in users can like tracks.
