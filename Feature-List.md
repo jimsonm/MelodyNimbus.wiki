@@ -4,6 +4,10 @@
 
 MelodyNimbus, a SoundCloud clone, is an audio distribution platform where users can upload, share, and stream tracks.
 
+### Hosting on Heroku
+
+* If you'd like to check out a live version of the site, we are on Heroku!
+
 ### New Account Creation, Login, Logout, Demo Login
 
 * Users can create a new account, login, and logout.
@@ -12,10 +16,6 @@ MelodyNimbus, a SoundCloud clone, is an audio distribution platform where users 
 * Logged in users can edit their profile.
 * Logged in users can upload/delete tracks, add comments, and like tracks.
 * Logged in users can delete their account.
-
-### Hosting on Heroku
-
-* If you'd like to check out a live version of the site, we are on Heroku!
 
 ### Tracks
 
