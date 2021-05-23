@@ -2,15 +2,15 @@
 
 ## MVP List
 
-Scholar, a Genius clone, is a website for users to share knowledge and gain insight on their favorite songs and song lyrics.
+MelodyNimbus, a SoundCloud clone, is an audio distribution platform where users can upload, share, and stream tracks.
 
 ### New Account Creation, Login, Logout, Demo Login
 
 * Users can create a new account, login, and logout.
 * Users can utilize a demo user to test out the features of the site.
-* Users cannot annotate lyrics, add comments, or upvote/downvote comments unless they are logged in.
+* Users cannot upload tracks, add comments, or like tracks unless they are logged in.
 * Logged in users can edit their profile.
-* Logged in users can annotate lyrics, add comments, and upvote/downvote comments.
+* Logged in users can upload/delete tracks, add comments, and like tracks.
 * Logged in users can delete their account.
 
 ### Hosting on Heroku
@@ -19,13 +19,8 @@ Scholar, a Genius clone, is a website for users to share knowledge and gain insi
 
 ### Tracks
 
-* Logged in users can submit and edit song lyrics.
-* All users can view lyrics, track description, views, and producers regardless of login status.
-
-### Annotations
-
-* Logged in users can submit annotations to song lyrics.
-* All users can view annotations to song lyrics regardless of login status.
+* Logged in users upload, delete and update tracks.
+* All users can listen to tracks regardless of login status.
 
 ### Comments
 
@@ -34,4 +29,4 @@ Scholar, a Genius clone, is a website for users to share knowledge and gain insi
 
 ### Upvotes/Downvotes
 
-* Logged in users can upvote and downvote comments.
+* Logged in users can like tracks.
